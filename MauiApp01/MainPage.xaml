@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp01.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            
+            <Label x:Name="etiqueta1" Text="Este es un texto en una etiqueta" FontFamily="Arial" FontSize="16" />
+
+            <Entry x:Name="txtUsuario" Placeholder="ingrese su usuario"></Entry>
+
+            <Button x:Name="cmdOk" 
+                    Text="Haga click aqui!!"
+                    ImageSource="dotnet_bot.png"
+                    ContentLayout="Left, 0">
+            </Button>
+
+            <ImageButton x:Name="cmdImagen"
+                         Source="dotnet_bot.png"
+                         HeightRequest="90"
+                         Clicked="cmdImagen_Clicked"
+                         BorderColor="Red"
+                         BorderWidth="1">
+            </ImageButton>
+
+            <HorizontalStackLayout Spacing="5">
+                <Label Text="Recordar credenciales"
+                       VerticalOptions="Center"></Label>
+                <Switch x:Name="swRecordarUsuario"
+                        OnColor="Green"
+                        ThumbColor="White"
+                        IsToggled="True"
+                        Toggled="swRecordarUauario_Toggled"></Switch>
+            </HorizontalStackLayout>
+
+            <VerticalStackLayout RadioButtonGroup.GroupName="Opciones"
+                                 RadioButtonGroup.SelectedValue="2">
+                <Label Text="Elija una opcion"></Label>
+                <RadioButton Content="Opcion1" Value="1" CheckedChanged="RadioButton_ChekedChanged"></RadioButton>
+                <RadioButton Content="Opcion2" Value="2" CheckedChanged="RadioButton_ChekedChanged"></RadioButton>
+                <RadioButton Content="Opcion3" Value="3" CheckedChanged="RadioButton_ChekedChanged"></RadioButton>
+            </VerticalStackLayout>
+
+            <Label Text="Elija OTRA opción"></Label>
+            <RadioButton Content="Opcion 1" Value="1" GroupName="opciones2" CheckedChanged="RadioButton_ChekedChanged" ></RadioButton>
+            <RadioButton Content="Opcion 2" Value="1" GroupName="opciones2" CheckedChanged="RadioButton_ChekedChanged" ></RadioButton>
+            <RadioButton Content="Opcion 3" Value="1" GroupName="opciones2" CheckedChanged="RadioButton_ChekedChanged" ></RadioButton>
+
+
+            <Image Source="dotnet_bot.png" WidthRequest="350" HeightRequest="350"></Image>
+            <Image x:Name="imgLogotipo" Source="https://me-l.co/6n140xgq" ></Image>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
